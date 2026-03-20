@@ -1,0 +1,10 @@
+# Python
+backend/venv/
+backend/__pycache__/
+
+# Node
+stock-frontend/node_modules/
+stock-frontend/build/
+
+# Misc
+.env
